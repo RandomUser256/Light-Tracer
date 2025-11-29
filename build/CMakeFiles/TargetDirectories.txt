@@ -1,0 +1,12 @@
+C:/Users/maxim/OneDrive/Documents/GitHub/Light-Tracer/build/CMakeFiles/imgui.dir
+C:/Users/maxim/OneDrive/Documents/GitHub/Light-Tracer/build/CMakeFiles/LightTracer.dir
+C:/Users/maxim/OneDrive/Documents/GitHub/Light-Tracer/build/CMakeFiles/INSTALL.dir
+C:/Users/maxim/OneDrive/Documents/GitHub/Light-Tracer/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/maxim/OneDrive/Documents/GitHub/Light-Tracer/build/CMakeFiles/ZERO_CHECK.dir
+C:/Users/maxim/OneDrive/Documents/GitHub/Light-Tracer/build/glfw-master/CMakeFiles/uninstall.dir
+C:/Users/maxim/OneDrive/Documents/GitHub/Light-Tracer/build/glfw-master/CMakeFiles/INSTALL.dir
+C:/Users/maxim/OneDrive/Documents/GitHub/Light-Tracer/build/glfw-master/CMakeFiles/ALL_BUILD.dir
+C:/Users/maxim/OneDrive/Documents/GitHub/Light-Tracer/build/glfw-master/src/CMakeFiles/glfw.dir
+C:/Users/maxim/OneDrive/Documents/GitHub/Light-Tracer/build/glfw-master/src/CMakeFiles/update_mappings.dir
+C:/Users/maxim/OneDrive/Documents/GitHub/Light-Tracer/build/glfw-master/src/CMakeFiles/INSTALL.dir
+C:/Users/maxim/OneDrive/Documents/GitHub/Light-Tracer/build/glfw-master/docs/CMakeFiles/INSTALL.dir

@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/maxim/OneDrive/Documents/GitHub/Light-Tracer/build/cmake_install.cmake",
+		"C:/Users/maxim/OneDrive/Documents/GitHub/Light-Tracer/build/glfw-master/cmake_install.cmake",
+		"C:/Users/maxim/OneDrive/Documents/GitHub/Light-Tracer/build/glfw-master/src/cmake_install.cmake",
+		"C:/Users/maxim/OneDrive/Documents/GitHub/Light-Tracer/build/glfw-master/docs/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
